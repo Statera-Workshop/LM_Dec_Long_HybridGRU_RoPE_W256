@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_long_hybridgru_rope_w256)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Long_HybridGRU_RoPE_W256
 
 HybridGRU_RoPE_W256 - Long family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.695 -> 0.001 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.404 / test 1.393 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.405 / test 1.390 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.403 / test 1.391 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.336 / test 1.335 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 835 MB, inference 274 MB
 - Peak GPU memory at length 8192 (batch 1): train 9139 MB, inference 3065 MB
